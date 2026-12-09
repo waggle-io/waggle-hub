@@ -1,0 +1,15 @@
+apiVersion: hive.openshift.io/v1
+kind: ClusterImageSet
+metadata:
+  name: openshift-4.21.44-x86-64
+  labels:
+    waggle.io/minor: "4.21"
+    waggle.io/channel: stable
+    waggle.io/offered: "true"
+    waggle.io/default: "false"
+  annotations:
+    waggle.io/version: 4.21.44
+    waggle.io/errata: https://access.redhat.com/errata/RHSA-2026:102917
+    waggle.io/support-ends: "2027-08-03"
+spec:
+  releaseImage: quay.io/openshift-release-dev/ocp-release@sha256:a31bd832f7b215b36867303b1c8b8682330cb56f96ae7f8b554bd28bd5a029a2
